@@ -1,5 +1,8 @@
 # Home made pakcages for loongarch/loong64 architecture | 自编译的适用于 loongarch/loong64 架构的包 #
 
+
+----------
+
 ## linux kernel | linux 内核 ##
 
 Fetch code from kernel.org, plus some modifications | 从 kernel.org 获取官方源代码，加上一些修改
@@ -15,6 +18,8 @@ Fetch code from kernel.org, plus some modifications | 从 kernel.org 获取官�
 * https://github.com/torvalds/linux
 
 
+----------
+
 ## Tomcat Native 1 ##
 
 Allow Tomcat use OpenSSL certificate for HTTPS connector in server.xml | 让 Tomcat 可以在 server.xml 中为 HTTPS 连接器使用 OpenSSL 证书
@@ -24,12 +29,16 @@ Allow Tomcat use OpenSSL certificate for HTTPS connector in server.xml | 让 Tom
 * https://tomcat.apache.org/native-1.3-doc/index.html
 
 
+----------
+
 ## Geany-JSON-Prettifier | Geany 文本编辑器的 JSON 代码格式化插件 ##
 
 ### Project URL | 项目网址 ###
 
 * https://github.com/zhgzhg/Geany-JSON-Prettifier
 
+
+----------
 
 ## Netbird client | Netbird 客户端 ##
 
@@ -39,9 +48,21 @@ Allow Tomcat use OpenSSL certificate for HTTPS connector in server.xml | 让 Tom
 * https://github.com/netbirdio/netbird
 
 
+----------
+
 ## CNMPlayer - unofficial music player on terminal for NetEase Cloud Music | CNMPlayer - 运行在终端下的非官方网易云音乐播放器 ##
 
 ### Project URL | 项目网址 ###
 
 * https://github.com/professor-lee/CNMPlayer
+
+
+----------
+
+## DOSBox Staging  ##
+
+### Project URL | 项目网址 ###
+
+* https://www.dosbox-staging.org
+* https://github.com/dosbox-staging/dosbox-staging
 
