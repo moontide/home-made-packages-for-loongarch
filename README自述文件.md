@@ -66,3 +66,14 @@ Allow Tomcat use OpenSSL certificate for HTTPS connector in server.xml | 让 Tom
 * https://www.dosbox-staging.org
 * https://github.com/dosbox-staging/dosbox-staging
 
+
+----------
+
+## Kitty Browser | Kitty 浏览器 - 运行在终端中且支持图片的浏览器（类似的：[browsh](https://github.com/browsh-org/browsh)、[carbonyl](https://github.com/fathyb/carbonyl)） ##
+
+注意：[此浏览器需要特殊的终端软件](https://github.com/graiz/KittyBrowser/blob/main/docs/USING.md#terminals)，比如 [kitty](https://sw.kovidgoyal.net/kitty/)、[ghostty](https://ghostty.org/)，才能较好的运行。
+
+### Project URL | 项目网址 ###
+
+* https://github.com/graiz/KittyBrowser
+
